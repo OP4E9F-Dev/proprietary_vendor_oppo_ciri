@@ -6,6 +6,7 @@ soong_namespace {
     imports: [
         "hardware/oplus",
         "hardware/qcom-caf/wlan",
+        "vendor/oneplus/sm7250-common",
         "vendor/qcom/opensource/display",
     ],
 }
@@ -5423,38 +5424,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libosensehalclient",
-    owner: "oppo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libosensehalclient.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "liblog",
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "vendor.oplus.hardware.osense.client@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libsnpe_loader",
     owner: "oppo",
     strip: {
@@ -5740,62 +5709,6 @@ cc_prebuilt_library_shared {
                 "libormshalclient",
                 "vendor.oplus.hardware.cameraextension@1.0",
                 "libz",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.orms@1.0",
-    owner: "oppo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.orms@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.osense.client@1.0",
-    owner: "oppo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.osense.client@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",

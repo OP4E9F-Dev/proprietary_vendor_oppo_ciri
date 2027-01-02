@@ -566,7 +566,6 @@ PRODUCT_PACKAGES += \
     libop-ai-beauty-body-detection \
     libop-ai-beauty-faceretouch-cn \
     libormshalclient \
-    libosensehalclient \
     libsnpe_loader \
     libsnpeml \
     libstblur_api \
@@ -578,8 +577,6 @@ PRODUCT_PACKAGES += \
     libwatermark_photo \
     sensors.hal.tof \
     vendor.oplus.hardware.cameraextension@1.0-service-impl \
-    vendor.oplus.hardware.orms@1.0 \
-    vendor.oplus.hardware.osense.client@1.0 \
     manifest_oplus_cameraextension.xml \
     cnss-daemon \
     hvdcp_opti \
